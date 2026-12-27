@@ -1,0 +1,43 @@
+MEMORANDUM
+
+TO: Chief Financial Officer, Zippto
+
+FROM: Data Analytics Team
+
+DATE: December 27, 2026
+
+SUBJECT: Zippto Night Owl (00:00–03:59 IST) — Profitability Review & Free-Delivery Experiment Readout
+
+1. The Decision
+
+Immediately end blanket free delivery during night hours, pause night operations in Hyderabad and Gurugram, and keep Bengaluru and Mumbai open under strict margin-optimization targets.
+
+Night orders (00:00–03:59 IST) show strong repeat customer demand, but fixed night store overhead (₹2,300/store/night) and blanket delivery-fee waivers make the current rollout unprofitable across all four cities.
+
+2. Three Pieces of Evidence
+
+1. Night Unit Economics Are Negative Across Every City — Driven by Fixed Store Costs in Lower-Volume Markets
+
+Since launch (28 Sep – 22 Nov 2026, 56 nights), each city carried ₹515,200 in fixed night store costs (4 night-enabled stores × 56 nights × ₹2,300).
+Contribution Margin per Night Order (after fixed store cost):
+Hyderabad: ₹-52.14 (5,061 orders)
+Gurugram: ₹-50.65 (5,239 orders)
+Mumbai: ₹-9.41 (8,973 orders)
+Bengaluru: ₹-1.77 (10,070 orders)
+By contrast, day orders (04:00–23:59 IST) consistently generate ~₹97 in contribution margin per order across all four cities.
+
+2. Blanket Free Delivery Destroys Margin and Suffers Complete Novelty Decay
+
+The 50/50 A/B test passed randomization and balance checks (21,098 free_delivery vs. 20,902 control; SRM $\chi^2 = 0.9147$, $p = 0.3389$; city balance $p = 0.4925$).
+While free_delivery lifted overall order frequency by +14.85% (0.7467 vs. 0.6501 orders/user, $p = 1.66 \times 10^{-10}$), it had no statistically significant effect on conversion (21.53% vs. 21.18%, $p = 0.377$) or AOV (₹475.54 vs. ₹474.54, $p = 0.707$).
+It reduced variable contribution margin by ₹12.48 per assigned user (-30.96%, ₹27.82 vs. ₹40.30, $p = 5.50 \times 10^{-48}$).
+Weekly lift collapsed from +36.57% in Week 1 and +27.19% in Week 2 down to -0.03% in Week 8 (1,777 vs. 1,761 orders). Continuing the promotion subsidizes existing demand with zero lasting volume gain.
+
+3. Demand Quality Is High, Especially in Core Metros — Worth Preserving, Not Abandoning
+
+85.72% of night customers (7,687 / 8,968) placed 2 or more night orders since launch, confirming genuine repeat demand during late-night hours.
+However, refund rates are 50% higher at night (2.72% of GMV vs. 1.81% during the day), indicating fulfillment or stock-out friction that erodes margin further.
+3. Key Risks & Mitigations
+Loss of High-Repeat Night Users in Paused Cities: Pausing Hyderabad and Gurugram risks churning repeat night customers (85.72% repeat rate overall). Mitigation: Redirect those users with targeted daytime offers or consolidate late-night demand into fewer dark stores instead of running 4 stores per city.
+Competitor Poaching After Removing Free Delivery: Ending blanket free delivery could temporarily soften Week 9+ volume. Mitigation: Replace blanket waivers with a minimum-cart-value threshold (above the ₹475 night AOV) so subsidies only fund margin-positive baskets.
+Higher Night Refund Rate (2.72% vs. 1.81%): Left unaddressed, night quality issues will continue to leak GMV in Bengaluru and Mumbai. Mitigation: Audit SKU stock-outs and late-night fulfillment SLAs for the top refunded orders before expanding night hours again.
